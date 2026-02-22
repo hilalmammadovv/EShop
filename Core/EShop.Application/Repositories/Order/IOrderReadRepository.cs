@@ -1,0 +1,9 @@
+﻿using EShop.Domain.Entities.Concretes;
+using EShop.Application.Repositories.Common;
+
+namespace EShop.Application.Repositories;
+
+public interface IOrderReadRepository : IReadGenericRepository<Order>
+{
+    Task<List<Order>> GetOrdersWithCustomerAsync();
+}
